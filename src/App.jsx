@@ -1,5 +1,5 @@
 import { Routes, Route } from 'react-router-dom'
-import "./styles/Global-styles.css.css"
+
 import Navbar from './components/Navbar.jsx'
 import Home from './pages/Home.jsx'
 import About from './pages/About.jsx'

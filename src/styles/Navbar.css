@@ -1,64 +1,196 @@
-/* Navbar .css */
+/* ==============================
+   Navbar
+================================= */
+
 .navbar {
+  width: 100%;
   display: flex;
-  justify-content: space-between;
   align-items: center;
+  justify-content: space-between;
+
   padding: 1rem 2rem;
-  background-color: #ffffff;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+
+  background-color: var(--bg-surface);
+  border-bottom: 1px solid var(--border);
+
+  box-shadow: var(--shadow-sm);
+
+  position: relative;
+  z-index: 100;
 }
+
+/* Logo */
 
 .navbar-logo a {
+  color: var(--primary);
+  text-decoration: none;
+
   font-size: 1.5rem;
-  font-weight: bold;
-  color: #087cf0;
-  text-decoration: none;
-}
+  font-weight: 800;
+  letter-spacing: -0.03em;
 
-.navbar-links {
-  display: flex;
-  list-style: none;
-  gap: 2rem;
-}
-
-.navbar-links a {
-  text-decoration: none;
-  color: #555555;
-  font-weight: 500;
   transition: color 0.2s ease;
 }
 
-.navbar-actions {
-    display: flex;
-  gap: 1rem;
+.navbar-logo a:hover {
+  color: var(--primary-hover);
+}
+
+/* Navigation */
+
+.navbar-links {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+
+  list-style: none;
+}
+
+.navbar-links a {
+  position: relative;
+
+  color: var(--text-secondary);
+  text-decoration: none;
+
+  font-size: 0.95rem;
+  font-weight: 500;
+
+  transition: color 0.2s ease;
 }
 
 .navbar-links a:hover {
-  color: #087cf0;
+  color: var(--primary);
 }
 
-.btn  {
-    text-decoration: none;
-  padding: 0.5rem 1.25rem;
-  font-size: 0.95rem;
-  font-weight: 600;
+/* Small underline animation */
+
+.navbar-links a::after {
+  content: "";
+
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+
+  width: 0;
+  height: 2px;
+
+  background-color: var(--primary);
+
+  transition: width 0.2s ease;
+}
+
+.navbar-links a:hover::after {
+  width: 100%;
+}
+
+/* Actions */
+
+.navbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+/* Shared Navbar Button */
+
+.navbar .btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 0.55rem 1.15rem;
+min-width: 90px;
   border: none;
-  border-radius: 6px;
-  cursor: pointer;
-  transition: background-color 0.2s ease;
+  border-radius: var(--radius-sm);
+
+  font-size: 0.9rem;
+  font-weight: 600;
+
+  text-decoration: none;
+
+  transition:
+    background-color 0.2s ease,
+    transform 0.15s ease,
+    box-shadow 0.2s ease;
 }
+
+.navbar .btn:active {
+  transform: translateY(1px);
+}
+
+/* Login */
+
 .btn-login {
-  color: #ffffff;
-  background-color: #0056b3;
+  color: var(--primary);
+  background-color: var(--primary-light);
 }
+
+.btn-login:hover {
+  background-color: #e0e7ff;
+}
+
+/* Signup */
+
 .btn-signup {
   color: #ffffff;
-  background-color: #313f4d;
-}
-.btn-login:hover {
-  background-color: #0056b3;
+  background-color: var(--primary);
 }
 
 .btn-signup:hover {
-  background-color: #0056b3;
+  background-color: var(--primary-hover);
+  box-shadow: var(--shadow-sm);
+}
+
+/* ==============================
+   Responsive
+================================= */
+
+@media (max-width: 768px) {
+  .navbar {
+    padding: 1rem 1.25rem;
+  }
+
+  .navbar-links {
+    gap: 1rem;
+  }
+
+  .navbar-actions {
+    gap: 0.5rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+
+  .navbar-links {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 400px) {
+  .navbar {
+    padding: 0.875rem 1rem;
+  }
+
+  .navbar-logo a {
+    font-size: 1.25rem;
+  }
+
+  .navbar-links {
+    gap: 0.75rem;
+  }
+
+  .navbar-links a {
+    font-size: 0.85rem;
+  }
+
+  .navbar .btn {
+    padding: 0.45rem 0.8rem;
+    font-size: 0.8rem;
+  }
 }
