@@ -45,14 +45,14 @@ export const products = [
     id: 7,
     name: "Portable Power Bank 20000mAh",
     price: 39.99,
-    image: "https://images.unsplash.com/photo-1609592424082-f5e612cb3179?w=500&q=80",
+    image: "https://images.unsplash.com/photo-1614399113305-a127bb2ca893?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
     description: "High-capacity battery brick capable of jumpstarting a small starship."
   },
   {
     id: 8,
     name: "Aluminum Laptop Stand",
     price: 34.50,
-    image: "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=500&q=80",
+    image: "https://images.unsplash.com/photo-1629317480826-910f729d1709?q=80&w=1074&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
     description: "Sleek cooling mount designed for ergonomic eye level and maximum airflow."
   },
   {

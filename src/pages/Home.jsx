@@ -1,5 +1,4 @@
 import "../styles/Home.css"
-import {Link} from "react-router-dom"
 import ProductCard from "../components/ProductCard"
 import {getProducts}   from  "../data/products"
 

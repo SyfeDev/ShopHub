@@ -2,7 +2,6 @@
 
 /* Container Setup */
 .home {
-
   color: #1f2937;
   background-color: #f9fafb;
   min-height: 100vh;
@@ -97,6 +96,7 @@
   /* Multi-line truncation */
   display: -webkit-box;
   -webkit-line-clamp: 2;
+  line-clamp: 2;
   -webkit-box-orient: vertical;
   overflow: hidden;
 }
